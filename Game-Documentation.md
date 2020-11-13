@@ -3,4 +3,4 @@
 ### * Internal economy: Health, money, items.
 ### * Progression mechanics: Quests, Virus test.
 ### * Tactical maneuvering: Levelling up and unlocking access to different areas on the map.
-### * social Interaction: Nothing at the moment.
+### * social Interaction: Social distancing. (2 meters apart)

@@ -1,1 +1,1 @@
-![Requairements]file:///C:/Users/samue/OneDrive/Pulpit/Requirements.jpg
+![](https://github.com/Patapl123/Group10/issues/2#issue-743865682)

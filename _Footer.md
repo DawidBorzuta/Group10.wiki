@@ -1,1 +1,0 @@
-![](file:///C:/Users/Daniel/Desktop/Requirements.jpg)

@@ -1,1 +1,1 @@
-![Requairements](file:///C:/Users/samue/OneDrive/Pulpit/Requirements.jpg)
+![Requairements]file:///C:/Users/samue/OneDrive/Pulpit/Requirements.jpg

@@ -1,1 +1,1 @@
-![](https://github.com/Patapl123/Group10/issues/2#issue-743865682)
+![](https://user-images.githubusercontent.com/74412266/99261951-47441300-2815-11eb-9a4f-24c9c3c939bc.jpg)

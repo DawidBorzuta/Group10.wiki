@@ -7,5 +7,13 @@
 ![image](https://user-images.githubusercontent.com/74412266/99851990-febf8900-2b77-11eb-94d7-5c523286fc16.png)
 ## Shop
 ![image](https://user-images.githubusercontent.com/74412266/99852056-15fe7680-2b78-11eb-9ca8-ecb9210af87f.png)
-## 
+## Player Character
+![](https://cdn.discordapp.com/attachments/764086218560241689/779306375850360852/Artboard_1-100.jpg)
+## Enemies
+### 1
+![image](https://user-images.githubusercontent.com/74412266/99854863-85c33000-2b7d-11eb-8090-e228348161e7.png)
+### 2
+![image](https://user-images.githubusercontent.com/74412266/99854892-98d60000-2b7d-11eb-89e8-5f97889122c0.png)
+
+
 

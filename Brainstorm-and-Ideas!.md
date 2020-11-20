@@ -1,4 +1,5 @@
-# Brainstorm
+# BrainStorm
+![image](https://user-images.githubusercontent.com/74412266/99849331-4bed2c00-2b73-11eb-9344-88bc8a9e96ee.png)
 
 ##  Game ideas:
 #### •	Education game which helps people with mental health.

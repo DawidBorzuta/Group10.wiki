@@ -1,14 +1,18 @@
 # Brainstorm
+
 ##  Game ideas:
 #### •	Education game which helps people with mental health.
 #### •	RPG game where you have to kill zombies to survive.
 #### •	Survival game.
 #### •	RPG-Educational game about covid.
 ## Style ideas:
-Realistic style, 
-Cartoon style, 
-Anime Style, 
-Kids Style, 
-Black-White style. 
+* Realistic style, 
+* Cartoon style, 
+* Anime Style, 
+* Kids Style, 
+* Black-White style. 
+
+### The Finial Idea
+The final idea is to create a 2D RPG game where the player can fight the virus and complete daily tasks and fight the virus.
 
 

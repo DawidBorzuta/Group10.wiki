@@ -13,7 +13,6 @@ The ESc menu / pause in game menu
 # Map
 The Whole map will appear after player press TAB.
 ![](https://cdn.discordapp.com/attachments/764086218560241689/771728231325237268/MAP.jpg)
-# Player Character
-![](https://cdn.discordapp.com/attachments/764086218560241689/779306375850360852/Artboard_1-100.jpg)
+
 
 

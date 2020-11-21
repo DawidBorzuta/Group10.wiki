@@ -11,9 +11,9 @@
 * Cartoon style, 
 * Anime Style, 
 * Kids Style, 
-* Black-White style. 
+* Black and White style. 
 
-### The Finial Idea
+### The Final Idea
 The final idea is to create a 2D RPG game where the player can fight the virus and complete daily tasks and fight the virus.
 
 

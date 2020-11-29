@@ -13,7 +13,7 @@ Our aim is to create an RPG game which will help people to acknowledge the risk 
 
 ### Our Group 🥇 💯 ;
 
-* Samuel K Developer/Engineer/Leader of all these Ships!
+* Samuel K 
 * Dawid B	Artist
 * Tomas B	Artist
 * Georgi A Designer

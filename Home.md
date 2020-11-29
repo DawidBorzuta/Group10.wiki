@@ -13,9 +13,9 @@ Our aim is to create an RPG game which will help people to acknowledge the risk 
 
 ### Our Group 🥇 💯 ;
 
-* Samuel K 
-* Dawid B	Artist
-* Tomas B	Artist
+* Samuel K Developer/Engiere
+* Dawid B Artist
+* Tomas B Artist
 * Georgi A Designer
 * Daniel A Artist
 

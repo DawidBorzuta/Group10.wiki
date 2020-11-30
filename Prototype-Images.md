@@ -1,3 +1,5 @@
+# Prototype gameplay
+![](https://cdn.discordapp.com/attachments/764086218560241689/781602496610828348/changeble_equipment.png)
 # MAIN MENU
 This is a concept of how the main menu will look like 
 ![](https://cdn.discordapp.com/attachments/764086218560241689/776790511632646174/main_menu_2.jpg)

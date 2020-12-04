@@ -43,7 +43,7 @@ Made by Dawid Borzuta
 ***
 
 ## Player Character
-
+Made by Tomas Bartusevičius
 ***
 
 ![](https://cdn.discordapp.com/attachments/764086218560241689/779306375850360852/Artboard_1-100.jpg)
@@ -51,7 +51,7 @@ Made by Dawid Borzuta
 ***
 
 ## Enemies
-
+Made by Tomas Bartusevičius
 ***
 
 ### 1
@@ -71,7 +71,7 @@ Made by Dawid Borzuta
 ***
 
 ## Police officer
-
+Made by Tomas Bartusevičius
 ***
 
 ![police](https://user-images.githubusercontent.com/74412266/101209508-c043c700-366b-11eb-9a9c-9eb59f2dbdec.jpg)

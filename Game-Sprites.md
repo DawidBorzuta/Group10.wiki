@@ -9,15 +9,15 @@
 ## Hospital
 
 ***
-
+Made by Dawid Borzuta
 ![image](https://user-images.githubusercontent.com/74412266/99851761-8b1d7c00-2b77-11eb-99a4-fc09c8e8ea54.png)
 
 ***
 
-Made by Dawid Borzuta
+
 
 ***
-
+Made by Dawid Borzuta
 ## House
 
 ***
@@ -26,19 +26,19 @@ Made by Dawid Borzuta
 
 ***
 
-Made by Dawid Borzuta
+
 
 ***
 
 ## Shop
-
+Made by Dawid Borzuta
 ***
 
 ![image](https://user-images.githubusercontent.com/74412266/99852056-15fe7680-2b78-11eb-9ca8-ecb9210af87f.png)
 
 ***
 
-Made by Dawid Borzuta
+
 
 ***
 

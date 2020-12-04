@@ -47,7 +47,7 @@ Made by Dawid Borzuta
 ***
 
 ## Press e for item
-
+Made by Dawid Borzuta
 ***
 
 ![press e for item](https://user-images.githubusercontent.com/74412266/101208463-23345e80-366a-11eb-891d-e6f2f8883101.png)
@@ -55,7 +55,7 @@ Made by Dawid Borzuta
 ***
 
 ## Quest complete
-
+Made by Dawid Borzuta
 ***
 
 ![quest complete](https://user-images.githubusercontent.com/74412266/101208530-3c3d0f80-366a-11eb-89a3-170528a48ec2.jpg)

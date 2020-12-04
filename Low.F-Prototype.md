@@ -4,11 +4,11 @@ Georgi
 # Quest example User centered design example
 ![](https://cdn.discordapp.com/attachments/715249264250454057/783051430377553960/PROTOTYPE2.png)
 Georgi
-# Shop UI
 
-Georgi
 # Shop UI design example
 ![](https://cdn.discordapp.com/attachments/715249264250454057/783051433234792468/shop_-_Copy.png)
+Georgi
+# Shop UI
 In Game store 
 ## ![](https://cdn.discordapp.com/attachments/764086218560241689/776784213575729152/shop.jpg)
 # Pause menu

@@ -54,7 +54,7 @@ Made by Tomas Bartusevičius
 Made by Tomas Bartusevičius
 ***
 
-### 1
+### Boss enemy
 
 ***
 
@@ -62,7 +62,7 @@ Made by Tomas Bartusevičius
 
 ***
 
-### 2
+### Regular enemy
 
 ***
 

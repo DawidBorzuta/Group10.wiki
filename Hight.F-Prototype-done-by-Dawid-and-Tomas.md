@@ -70,13 +70,6 @@
 
 ***
 
-## Police officer
-
-***
-
-![police](https://user-images.githubusercontent.com/74412266/101209508-c043c700-366b-11eb-9a9c-9eb59f2dbdec.jpg)
-
-***
 
 
 

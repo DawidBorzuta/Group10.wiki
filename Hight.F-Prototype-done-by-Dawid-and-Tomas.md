@@ -23,7 +23,7 @@ Made by Tomas Bartusevičius
 ***
 
 ## Loading screen
-
+Made by Tomas Bartusevičiu
 ***
 
 ![Loading screen](https://user-images.githubusercontent.com/74412266/101207783-08adb580-3669-11eb-90b8-3c5d473f6a3b.jpg)
@@ -31,7 +31,7 @@ Made by Tomas Bartusevičius
 ***
 
 ## Main Menu
-
+Made by Tomas Bartusevičiu
 ***
 
 ![mainmenu](https://user-images.githubusercontent.com/74412266/101207890-398dea80-3669-11eb-9d73-c164fe90c689.jpg)
@@ -39,7 +39,7 @@ Made by Tomas Bartusevičius
 ***
 
 ## Pause menu
-
+Made by Tomas Bartusevičiu
 ***
 
 ![Pause menu](https://user-images.githubusercontent.com/74412266/101208418-1152bb80-366a-11eb-8167-3622a6c60007.jpg)
@@ -63,7 +63,7 @@ Made by Dawid Borzuta
 ***
 
 ## Save game indication
-
+Made by Tomas Bartusevičiu
 ***
 
 ![save game indication](https://user-images.githubusercontent.com/74412266/101208572-465f0e00-366a-11eb-877b-b88c2e19bff5.jpg)

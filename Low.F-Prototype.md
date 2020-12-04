@@ -5,10 +5,11 @@ Georgi
 ![](https://cdn.discordapp.com/attachments/715249264250454057/783051430377553960/PROTOTYPE2.png)
 Georgi
 # Shop UI
-In Game store 
+
 Georgi
 # Shop UI design example
 ![](https://cdn.discordapp.com/attachments/715249264250454057/783051433234792468/shop_-_Copy.png)
+In Game store 
 ## ![](https://cdn.discordapp.com/attachments/764086218560241689/776784213575729152/shop.jpg)
 # Pause menu
 The ESc menu / pause in game menu

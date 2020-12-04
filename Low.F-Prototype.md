@@ -1,11 +1,14 @@
+# Prototype gameplay, user interface and changable equipment design
+![](https://cdn.discordapp.com/attachments/764086218560241689/781602496610828348/changeble_equipment.png)
 # Shop UI
 In Game store 
+# Shop UI design example
+![](https://cdn.discordapp.com/attachments/715249264250454057/783051433234792468/shop_-_Copy.png)
 ## ![](https://cdn.discordapp.com/attachments/764086218560241689/776784213575729152/shop.jpg)
 # Pause menu
 The ESc menu / pause in game menu
 ![](https://cdn.discordapp.com/attachments/764086218560241689/776790526917738536/pause_2.jpg)
-# Prototype gameplay, user interface and changable equipment design
-![](https://cdn.discordapp.com/attachments/764086218560241689/781602496610828348/changeble_equipment.png)
+
 # Quest example User centered design example
 ![](https://cdn.discordapp.com/attachments/715249264250454057/783051430377553960/PROTOTYPE2.png)
 # User Interface
@@ -13,8 +16,7 @@ The ESc menu / pause in game menu
 # Map
 The Whole map will appear after player press TAB.
 ![](https://cdn.discordapp.com/attachments/764086218560241689/771728231325237268/MAP.jpg)
-# Shop UI design example
-![](https://cdn.discordapp.com/attachments/715249264250454057/783051433234792468/shop_-_Copy.png)
+
 # MAIN MENU
 This is a concept of how the main menu will look like 
 ![](https://cdn.discordapp.com/attachments/764086218560241689/776790511632646174/main_menu_2.jpg)

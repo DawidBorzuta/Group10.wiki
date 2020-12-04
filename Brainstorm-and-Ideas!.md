@@ -16,4 +16,6 @@
 ### The Final Idea
 The final idea is to create a 2D RPG game where the player can fight the virus and complete daily tasks and fight the virus.
 
+***
+Samuel and Daniel
 

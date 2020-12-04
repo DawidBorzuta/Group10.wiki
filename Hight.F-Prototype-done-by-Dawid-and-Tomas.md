@@ -1,5 +1,5 @@
 # High-Quality Text
-
+Made by Dawid Borzuta
 ***
 
 ![high quality text](https://user-images.githubusercontent.com/74412266/101207651-d603bd00-3668-11eb-91ad-4bd1e0d1b10f.jpg)
@@ -7,7 +7,7 @@
 ***
 
 ## interactive item
-
+Made by Dawid Borzuta
 ***
 
 ![interactive item](https://user-images.githubusercontent.com/74412266/101207683-e0be5200-3668-11eb-8519-24cd3cdf56de.jpg)

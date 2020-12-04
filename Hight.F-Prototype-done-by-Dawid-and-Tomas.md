@@ -15,7 +15,7 @@ Made by Dawid Borzuta
 ***
 
 ## Loading screen main menu
-
+Made by Tomas Bartusevičius
 ***
 
 ![Loading screen main menu](https://user-images.githubusercontent.com/74412266/101207723-ee73d780-3668-11eb-873c-1cd96a31c18a.jpg)

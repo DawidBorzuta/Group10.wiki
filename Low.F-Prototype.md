@@ -17,6 +17,7 @@ The ESc menu / pause in game menu
 
 
 # User Interface
+Made by Dawid Borzuta
 ![](https://cdn.discordapp.com/attachments/764086218560241689/771727940396384256/unknown.png)
 # Map
 The Whole map will appear after player press TAB.

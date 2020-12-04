@@ -8,7 +8,7 @@
 
 ***
 
-Our aim is to create an RPG game which will help people to acknowledge the risk and danger or the Corona Virus (COVID-19) but also to create fun and entertaining game for everyone who enjoys playing a video game.
+Our aim is to create an RPG game called "Hero-19" which will help people to acknowledge the risk and danger or the Corona Virus (COVID-19) but also to create fun and entertaining game for everyone who enjoys playing a video game.
 
 
 ### Our Group 🥇 💯 ;

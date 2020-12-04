@@ -1,22 +1,83 @@
 # Sprites that will be used in-game as an environment.
+
+***
+
 ![image](https://user-images.githubusercontent.com/74412266/99851806-a4262d00-2b77-11eb-8aa6-94bda6a5395c.png)
 
+***
+
 ## Hospital
+
+***
+
 ![image](https://user-images.githubusercontent.com/74412266/99851761-8b1d7c00-2b77-11eb-99a4-fc09c8e8ea54.png)
+
+***
+
 Made by Dawid Borzuta
+
+***
+
 ## House
+
+***
+
 ![image](https://user-images.githubusercontent.com/74412266/99851990-febf8900-2b77-11eb-94d7-5c523286fc16.png)
+
+***
+
 Made by Dawid Borzuta
+
+***
+
 ## Shop
+
+***
+
 ![image](https://user-images.githubusercontent.com/74412266/99852056-15fe7680-2b78-11eb-9ca8-ecb9210af87f.png)
+
+***
+
 Made by Dawid Borzuta
+
+***
+
 ## Player Character
+
+***
+
 ![](https://cdn.discordapp.com/attachments/764086218560241689/779306375850360852/Artboard_1-100.jpg)
+
+***
+
 ## Enemies
+
+***
+
 ### 1
+
+***
+
 ![image](https://user-images.githubusercontent.com/74412266/99854863-85c33000-2b7d-11eb-8090-e228348161e7.png)
+
+***
+
 ### 2
+
+***
+
 ![image](https://user-images.githubusercontent.com/74412266/99854892-98d60000-2b7d-11eb-89e8-5f97889122c0.png)
+
+***
+
+## Police officer
+
+***
+
+![police](https://user-images.githubusercontent.com/74412266/101209508-c043c700-366b-11eb-9a9c-9eb59f2dbdec.jpg)
+
+***
+
 
 
 

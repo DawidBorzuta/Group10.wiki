@@ -1,9 +1,9 @@
 # Prototype gameplay, user interface and changeable equipment design
 ![](https://cdn.discordapp.com/attachments/764086218560241689/781602496610828348/changeble_equipment.png)
-Georgi
+Georgi, Dawid, Tom
 # Quest example User centered design example
 ![](https://cdn.discordapp.com/attachments/715249264250454057/783051430377553960/PROTOTYPE2.png)
-Georgi
+Georgi, Dawid, Tom
 
 # Shop UI design example
 ![](https://cdn.discordapp.com/attachments/715249264250454057/783051433234792468/shop_-_Copy.png)

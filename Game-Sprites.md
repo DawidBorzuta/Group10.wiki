@@ -17,9 +17,9 @@ Made by Dawid Borzuta
 
 
 ***
-Made by Dawid Borzuta
-## House
 
+## House
+Made by Dawid Borzuta
 ***
 
 ![image](https://user-images.githubusercontent.com/74412266/99851990-febf8900-2b77-11eb-94d7-5c523286fc16.png)

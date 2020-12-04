@@ -1,7 +1,10 @@
+#Level Design Concept
+![](https://cdn.discordapp.com/attachments/715249264250454057/784517893131468871/LevelDesign.png)
+Georgi
 # Prototype gameplay, user interface and changeable equipment design
 ![](https://cdn.discordapp.com/attachments/764086218560241689/781602496610828348/changeble_equipment.png)
 Georgi, Dawid, Tom
-# Quest example User centered design example
+# Quest example User-centred design example
 ![](https://cdn.discordapp.com/attachments/715249264250454057/783051430377553960/PROTOTYPE2.png)
 Georgi, Dawid, Tom
 

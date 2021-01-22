@@ -2,13 +2,17 @@
 
 ***
 
-# • Physics: Player movement, the gravity of objects, and collision with it.
+# • Physics: 
+### Player movement, the gravity of objects, and collision with it.
 
-### • Internal economy: Health, money, items.
+# • Internal economy:
+###  Health, money, items.
 
-### • Progression mechanics: Quests, Virus test.
+# • Progression mechanics:
+###  Quests, Virus test.
 
-### • Tactical manoeuvring: Levelling up and unlocking access to different items, upgrades of different parts of the map.
+# • Tactical manoeuvring:
+###  Levelling up and unlocking access to different items, upgrades of different parts of the map.
 
 ***
 

@@ -8,7 +8,7 @@ Please list below your functional and non-functional requirements. You must also
 ![image](https://user-images.githubusercontent.com/74412266/99851265-ca979880-2b76-11eb-8f1c-fd7f8ebe5223.png)
 ![image](https://user-images.githubusercontent.com/74412266/99851318-e26f1c80-2b76-11eb-98b4-5e1d31ff6c1c.png)
 
-***
+
 
 
 

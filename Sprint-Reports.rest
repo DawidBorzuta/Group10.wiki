@@ -409,3 +409,158 @@
 |                                                                      |
 | In-game menu programmed.                                             |
 +----------------------------------------------------------------------+
+
++----------------------------------------------------------------------+
+| **Sprint number:** 4                                                 |
++======================================================================+
+| **Dates:** 05/03/21 -- 19/03/21                                      |
++----------------------------------------------------------------------+
+| **Scrum Master:** Samuel                                             |
++----------------------------------------------------------------------+
+| **Tasks set for the Sprint (Sprint Backlog):**                       |
+|                                                                      |
+| **Requirements:**                                                    |
+|                                                                      |
+| **User Function:** Working quests/missions.                          |
+|                                                                      |
+| **Process:** Clear code.                                             |
+|                                                                      |
+| **User interface:** Sound effects.                                   |
+|                                                                      |
+| **Performance:** Optimised game.                                     |
+|                                                                      |
+| **Design:** One style/theme, balanced levels, the game should be     |
+| educational about covid, the game should target younger audience     |
+|                                                                      |
+| **Quality:** High quality textures, bug free.                        |
+|                                                                      |
+| **Tasks set:**                                                       |
+|                                                                      |
+| **Artists (Dawid, Tomas):**                                          |
+|                                                                      |
+| -   More items.                                                      |
+|                                                                      |
+| -   Additional NPC (infected person).                                |
+|                                                                      |
+| -   Battle scene sprites implementation (tile map) and fix camera.   |
+|                                                                      |
+| -   Tutorial scene background.                                       |
+|                                                                      |
+| -   Replace signs placeholder with sign sprite.                      |
+|                                                                      |
+| -   Option settings design implementation.                           |
+|                                                                      |
+| -   Attack animations.                                               |
+|                                                                      |
+| -   Battle interface design.                                         |
+|                                                                      |
+| **Designers (Georgi, Daniel):**                                      |
+|                                                                      |
+| -   Sound effects implementation for remaining scenes and actions.   |
+|                                                                      |
+| -   Dialogue fix (shorter version).                                  |
+|                                                                      |
+| -   Option settings (sound).                                         |
+|                                                                      |
+| **Engineer (Samuel):**                                               |
+|                                                                      |
+| -   Game loop fix.                                                   |
+|                                                                      |
+| -   Working shop.                                                    |
+|                                                                      |
+| -   Additional battles for different scenes.                         |
+|                                                                      |
+| -   Additional NPC's script.                                         |
+|                                                                      |
+| -   Additional items functionality scripts.                          |
+|                                                                      |
+| -   Economy (shop, money).                                           |
+|                                                                      |
+| -   Fix progression system.                                          |
+|                                                                      |
+| -   Finish dialogue system                                           |
+|                                                                      |
+| -   Complete audio manager.                                          |
+|                                                                      |
+| -   Tips about covid implementation on signs.                        |
+|                                                                      |
+| -   Game progression development.                                    |
+|                                                                      |
+| -   Fix player/enemy stats and items.                                |
+|                                                                      |
+| -   Game over and final boss.                                        |
++----------------------------------------------------------------------+
+| **Sprint Review - Report on what has been done and how:**            |
+|                                                                      |
+| **The sprint review was held on 17/03/21 and attended by Tomas,      |
+| Samuel, Dawid and Daniel.**                                          |
+|                                                                      |
+| **Before approving or rejecting the Sprint backlog items as noted    |
+| above, key outputs and decisions from the review were:**             |
+|                                                                      |
+| **Artists:**                                                         |
+|                                                                      |
+| **Tomas:**                                                           |
+|                                                                      |
+| Sign placeholder replaced by sign sprite.                            |
+|                                                                      |
+| Tutorial scene background implemented.                               |
+|                                                                      |
+| Battle scene tile map implementation and camera fix.                 |
+|                                                                      |
+| Additional covid infected NPC.                                       |
+|                                                                      |
+| **Dawid:**                                                           |
+|                                                                      |
+| Options menu design for buttons and background implemented.          |
+|                                                                      |
+| Additional item sprite (armour).                                     |
+|                                                                      |
+| Attack animations implemented.                                       |
+|                                                                      |
+| Battle interface design created.                                     |
+|                                                                      |
+| **Designers:**                                                       |
+|                                                                      |
+| **Georgi:** No contact (does not show up to the meetings).           |
+|                                                                      |
+| **Daniel:**                                                          |
+|                                                                      |
+| Options menu implemented.                                            |
+|                                                                      |
+| Dialogue fixed (picked up by Samuel).                                |
+|                                                                      |
+| Sound effects for remaining scenes and actions implemented.          |
+|                                                                      |
+| Additional item sprite (weapon).                                     |
+|                                                                      |
+| **Engineer:**                                                        |
+|                                                                      |
+| **Samuel:**                                                          |
+|                                                                      |
+| Game loop fixed.                                                     |
+|                                                                      |
+| Working shop developed.                                              |
+|                                                                      |
+| Additional battles for different scenes completed.                   |
+|                                                                      |
+| Additional NPC's scripts.                                            |
+|                                                                      |
+| Additional items functionality scripted.                             |
+|                                                                      |
+| Economy (shop, money) implemented.                                   |
+|                                                                      |
+| Fixed progression system.                                            |
+|                                                                      |
+| Finished dialogue system                                             |
+|                                                                      |
+| Completed audio manager system.                                      |
+|                                                                      |
+| Tips about covid implementation on signs.                            |
+|                                                                      |
+| Game progression developed.                                          |
+|                                                                      |
+| Fixed player/enemy stats and items.                                  |
+|                                                                      |
+| Game over screen and final boss implemented.                         |
++----------------------------------------------------------------------+

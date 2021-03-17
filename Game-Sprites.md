@@ -80,6 +80,21 @@ Made by Tomas Bartusevičius
 # Term 2
 # Characters
 Made by Tomas Bartusevičius
-![Characters](https://user-images.githubusercontent.com/74412174/111534941-38dd1800-8771-11eb-80e2-8844f5462be3.jpg)
+![Characters](https://user-images.githubusercontent.com/74412174/111534949-3b3f7200-8771-11eb-944e-7bff6166b00d.jpg)
+
+***
+# Tiles Version 1
+Made by Tomas Bartusevičius
+![Tiles](https://user-images.githubusercontent.com/74412174/111534945-3aa6db80-8771-11eb-8c5f-668a8c1446b3.jpg)
+
+***
+# Tiles Version 2
+Made by Tomas Bartusevičius
+![Tiles](https://user-images.githubusercontent.com/74412174/111534947-3aa6db80-8771-11eb-9122-3273013d9d65.jpg)
+
+***
+# Buildings Interiors
+Made by Tomas Bartusevičius
+![Interiors](https://user-images.githubusercontent.com/74412174/111534941-38dd1800-8771-11eb-80e2-8844f5462be3.jpg)
 
 ***

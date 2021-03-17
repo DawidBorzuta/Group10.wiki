@@ -79,5 +79,6 @@ Made by Tomas Bartusevičius
 ***
 # Term 2
 
+![Characters](https://user-images.githubusercontent.com/74412174/111534941-38dd1800-8771-11eb-80e2-8844f5462be3.jpg)
 
-
+***

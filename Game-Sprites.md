@@ -80,7 +80,7 @@ Made by Tomas Bartusevičius
 # Term 2
 # Characters
 Made by Tomas Bartusevičius
-![Characters](https://user-images.githubusercontent.com/74412174/111534949-3b3f7200-8771-11eb-944e-7bff6166b00d.jpg)
+![Characters](https://user-images.githubusercontent.com/74412174/111536000-61b1dd00-8772-11eb-9995-7a5c891ab720.jpg)
 
 ***
 # Tiles Version 1

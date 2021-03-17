@@ -100,5 +100,5 @@ Made by Tomas Bartusevičius
 ***
 # Character Animation and Sprites
 Made by Dawid Borzuta
-![Dawid](https://user-images.githubusercontent.com/74412174/111536557-10561d80-8773-11eb-91d1-81a2cc70b738.png)
+![Dawid](https://user-images.githubusercontent.com/74412174/111537138-bf92f480-8773-11eb-9257-2fd5d51878bf.png)
 ***

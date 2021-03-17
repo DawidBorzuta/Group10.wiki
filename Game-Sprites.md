@@ -102,3 +102,15 @@ Made by Tomas Bartusevičius
 Made by Dawid Borzuta
 ![Dawid](https://user-images.githubusercontent.com/74412174/111537138-bf92f480-8773-11eb-9257-2fd5d51878bf.png)
 ***
+# Button Design
+Made by Dawid Borzuta
+![Dawid](https://user-images.githubusercontent.com/74412174/111537269-e8b38500-8773-11eb-81d9-c6b87ce0e558.png)
+***
+# Main Menu Design
+Made by Dawid Borzuta
+![Dawid](https://user-images.githubusercontent.com/74412174/111537378-08e34400-8774-11eb-8c8c-625b0373cfe5.png)
+***
+# Effect Particles
+Made by Dawid Borzuta
+![Dawid](https://user-images.githubusercontent.com/74412174/111537433-1bf61400-8774-11eb-86f3-03e2a773e759.png)
+***

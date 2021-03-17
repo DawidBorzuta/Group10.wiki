@@ -10,17 +10,5 @@ Please list below your functional and non-functional requirements. You must also
 
 ***
 
-### Done by:
-
-***
-
-Samuel Krzyszpien
-
-***
-
-Dawid Borzuta
-
-***
-
 
 

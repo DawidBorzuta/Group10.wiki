@@ -128,3 +128,147 @@
 |                                                                      |
 | Movement system.                                                     |
 +----------------------------------------------------------------------+
+
++----------------------------------------------------------------------+
+| **Sprint number:** 2                                                 |
++======================================================================+
+| **Dates:** 05/02/21 -- 19/02/21                                      |
++----------------------------------------------------------------------+
+| **Scrum Master:** Tomas                                              |
++----------------------------------------------------------------------+
+| **Tasks set for the Sprint (Sprint Backlog):**                       |
+|                                                                      |
+| **Requirements:**                                                    |
+|                                                                      |
+| **User Function:** Working quests/missions, progression system, save |
+| and load the game, changeable equipment, interactive shop.           |
+|                                                                      |
+| **Process:** Clear code.                                             |
+|                                                                      |
+| **User Interface:** Working buttons, easy to navigate, readable      |
+| interface                                                            |
+|                                                                      |
+| **Design:** One style/theme, balanced levels.                        |
+|                                                                      |
+| **Quality:** High quality textures.                                  |
+|                                                                      |
+| **Tasks set:**                                                       |
+|                                                                      |
+| **Artists (Dawid, Tomas):**                                          |
+|                                                                      |
+| -   More NPC's.                                                      |
+|                                                                      |
+| -   More animations for NPC's.                                       |
+|                                                                      |
+| -   Player up and down animation.                                    |
+|                                                                      |
+| -   Battle particles.                                                |
+|                                                                      |
+| -   Inventory interface.                                             |
+|                                                                      |
+| -   Main menu design implementation                                  |
+|                                                                      |
+| -   Building insides sprites.                                        |
+|                                                                      |
+| **Designers (Georgi, Daniel):**                                      |
+|                                                                      |
+| -   Level design for building insides.                               |
+|                                                                      |
+| -   Fix main scene tile map.                                         |
+|                                                                      |
+| -   Script for dialogue.                                             |
+|                                                                      |
+| -   Quest design.                                                    |
+|                                                                      |
+| -   More sound effects.                                              |
+|                                                                      |
+| **Engineer (Samuel):**                                               |
+|                                                                      |
+| -   Option settings code.                                            |
+|                                                                      |
+| -   Save and load system.                                            |
+|                                                                      |
+| -   Levelling up.                                                    |
+|                                                                      |
+| -   Dialogue system.                                                 |
+|                                                                      |
+| -   Quest implementation and tracking (carried over to sprint 3).    |
+|                                                                      |
+| -   Bugfix.                                                          |
+|                                                                      |
+| -   Battle system (carried over to sprint 3).                        |
+|                                                                      |
+| -   Program main menu design.                                        |
++----------------------------------------------------------------------+
+| **Sprint Review - Report on what has been done and how:**            |
+|                                                                      |
+| **The sprint review was held on 18/02/21 and attended by Tomas,      |
+| Samuel, Dawid and Georgi.**                                          |
+|                                                                      |
+| **Before approving or rejecting the Sprint backlog items as noted    |
+| above, key outputs and decisions from the review were:**             |
+|                                                                      |
+| **Artists:**                                                         |
+|                                                                      |
+| **Tomas:**                                                           |
+|                                                                      |
+| NPC's (shopkeeper, doctor).                                          |
+|                                                                      |
+| Sprites for building insides (work, home) and tile-maps for these    |
+| scenes.                                                              |
+|                                                                      |
+| **Dawid:**                                                           |
+|                                                                      |
+| Animations for new NPC's.                                            |
+|                                                                      |
+| More animations for player (character flip when changing direction). |
+|                                                                      |
+| Player up and down animation.                                        |
+|                                                                      |
+| Battle particles.                                                    |
+|                                                                      |
+| Inventory interface design implementation (interface, buttons).      |
+|                                                                      |
+| Main menu design implementation (interface, buttons).                |
+|                                                                      |
+| **Designers:**                                                       |
+|                                                                      |
+| **Georgi:**                                                          |
+|                                                                      |
+| Tile-maps for new scenes (picked up by Tomas).                       |
+|                                                                      |
+| Sound effects uploaded to the project.                               |
+|                                                                      |
+| Sound effect implementation (picked up by Daniel).                   |
+|                                                                      |
+| Script for dialogue (picked up by Daniel).                           |
+|                                                                      |
+| **Daniel:**                                                          |
+|                                                                      |
+| Sound effects implementation (walking, background for new scenes,    |
+| button clicks).                                                      |
+|                                                                      |
+| Main scene tile-map fix.                                             |
+|                                                                      |
+| Quest design.                                                        |
+|                                                                      |
+| **Engineer:**                                                        |
+|                                                                      |
+| **Samuel:**                                                          |
+|                                                                      |
+| Basic dialogue system.                                               |
+|                                                                      |
+| Option settings code.                                                |
+|                                                                      |
+| Levelling up.                                                        |
+|                                                                      |
+| Battle system for work scene.                                        |
+|                                                                      |
+| Quest tracking.                                                      |
+|                                                                      |
+| Main menu design programmed.                                         |
+|                                                                      |
+| Save and load system.                                                |
+|                                                                      |
+| Bugfix.                                                              |
++----------------------------------------------------------------------+

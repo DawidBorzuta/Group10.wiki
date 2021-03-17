@@ -98,3 +98,6 @@ Made by Tomas Bartusevičius
 ![Interiors](https://user-images.githubusercontent.com/74412174/111534941-38dd1800-8771-11eb-80e2-8844f5462be3.jpg)
 
 ***
+# Character Animation and Sprites
+Made by Dawid Borzuta
+![DawidStuff](https://user-images.githubusercontent.com/74412174/111536557-10561d80-8773-11eb-91d1-81a2cc70b738.png)

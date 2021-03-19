@@ -9,19 +9,19 @@ Sprint 1
 
 ***
 
-Spring 2
+Sprint 2
 
 ***
 
 
 ***
 
-Spring 3
+Sprint 3
 
 ***
 
 ***
 
-Spring 4
+Sprint 4
 
 ***

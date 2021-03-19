@@ -16,8 +16,6 @@
 |                                                                      |
 | **User Interface:** Working buttons, Sound effects.                  |
 |                                                                      |
-| **Design:** One/style theme, Variety of interactable NPC’s,          |
-|  Animated NPC’s.                                                     |
 |                                                                      |
 | **Quality:** High quality textures.                                  |
 |                                                                      |

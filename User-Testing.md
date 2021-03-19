@@ -96,7 +96,7 @@
 ### 2 minutes 33 seconds to complete task #4
 ### 17 seconds to complete task #5
 ### 1 minute 16 seconds to complete task #6
-
+***
 # The errors encountered while testing were:
 1. Non-functioning options menu.
 2. The game does not indicate required button to press when it requests you to perform an action.

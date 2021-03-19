@@ -290,7 +290,7 @@
 |                                                                      |
 | **Process:** Clear code.                                             |
 |                                                                      |
-| Security:                                                            |
+| **Security:** Free of viruses.                                       |
 |                                                                      |
 | **User interface:** Sound effects.                                   |
 |                                                                      |

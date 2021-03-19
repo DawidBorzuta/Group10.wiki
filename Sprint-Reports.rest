@@ -16,6 +16,7 @@
 |                                                                      |
 | **User Interface:** Working buttons, Sound effects.                  |
 |                                                                      |
+| **Design:**                                                          |
 |                                                                      |
 | **Quality:** High quality textures.                                  |
 |                                                                      |

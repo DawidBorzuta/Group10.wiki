@@ -296,7 +296,7 @@
 |                                                                      |
 | **Performance:** Optimised game.                                     |
 |                                                                      |
-| **Design:** One style theme, Variety of interactable NPC’s,          |
+| **Design:** One style/theme, Variety of interactable NPC’s,          |
 |  Animated NPC’s.                                                     |
 |                                                                      |
 | **Quality:** High quality textures.                                  |
@@ -431,8 +431,8 @@
 |                                                                      |
 | **Performance:** Optimised game.                                     |
 |                                                                      |
-| **Design:** One style/theme, balanced levels, the game should be     |
-| educational about covid, the game should target younger audience,    |
+| **Design:** One style/theme, Balanced levels, The game should be     |
+| educational about covid, The game should target younger audience,    |
 | Variety of interactable NPC’s, Animated NPC’s.                       |
 |                                                                      |
 | **Quality:** High quality textures, bug free.                        |

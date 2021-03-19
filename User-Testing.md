@@ -105,7 +105,8 @@ The purpose of the testing is to investigate and assess the project from “Grou
 3. Issue with door colliders causing the player to enter or exit the scene unintentionally.
 
 ***
-
+# References:
+Your Bibliography: Juego Studio. 2021. Why game Testing? Importance of Game testing in Video Game Development. [online] Available at: https://www.juegostudio.com/blog/role-of-game-testing-in-video-game-development [Accessed 19 March 2021].
 
 
 

@@ -99,7 +99,7 @@ The purpose of the testing is to investigate and assess the project from “Grou
 
 ***
 
-# The errors encountered while testing were:
+# The errors encountered by peers during testing were:
 1. Non-functioning options menu.
 2. The game does not indicate required button to press when it requests you to perform an action.
 3. Issue with door colliders causing the player to enter or exit the scene unintentionally.

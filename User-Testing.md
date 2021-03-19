@@ -1,51 +1,47 @@
-# List of tasks for user testing:
+
+
+
+# 1st participant - Gabriela Pyjas Group 5th
+
+***
+**Task 1**: Explore the Main Menu, Check if all of the options are functioning correctly and Start a new Game. 
+Task performance time: 20 sec.
+Task errors: Options Menu doesn't work.
+User rating 0- 5: 3
 
 ***
 
-### 1. Explore the Main Menu, Check if all of the options are functioning correctly and Start a new Game.
+**Task 2**: Interact with the NPC, check the Signs and Check your Available Quests. 
+Task performance time:40 sec.
+Task errors: No errors.
+User rating 0- 5: 5
 
 ***
 
-### 2. Interact with the NPC, check the Signs and Check your Available Quests.
+**Task 3**: 5Complete the following Quests 2-4. 
+Task performance time: 4 min
+Task errors: No errors.
+User rating 0- 5: 3
 
 ***
 
-### 3. Rate: scale from 1-5.
+**Task 4**: Visit Shop and interact with NPC. 
+Task performance time:4 min.
+Task errors: no errors.
+User rating 0- 5: 5
 
 ***
 
-### 4. Complete the following Quests 2-4.
+**Task 5**: Find signs with information about the COVID. 
+Task performance time: 20 sec
+Task errors: No errors.
+User rating 0- 5: 3
 
 ***
 
-### 5. Visit Shop and interact with NPC.
-
-***
-
-### 6. Find signs with information about the COVID.
-
-***
-
-### 7. Check out the In-Game menu and put the use of some items.
-
-***
-
-# Overall Questions:
-
-***
-
-### 1.How did you like the Design of the Game on a Scale from 1-5
-
-***
-
-### 2.Do you know what is the aim of the game after completing the tutorial?
-
-***
-
-### 3. Is something making you confused or unclear?
-
-***
-
-### 4. Do you have any suggestion?> 
+**Task 6**: Check out the In-Game menu and use some items.  
+Task performance time: 50 sec
+Task errors: No errors
+User rating 0- 5: 5
 
 ***

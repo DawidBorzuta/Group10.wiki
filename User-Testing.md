@@ -11,35 +11,35 @@
 
 ***
 
-### **Task 2**: Interact with the tutorial NPC, check the signs and check your available Quests. 
+## **Task 2**: Interact with the tutorial NPC, check the signs and check your available Quests. 
 ### Task performance time:40 sec.
 ### Task errors: The game did not indicate required button to press in order to interact with a sign.
 ### User rating 0- 5: 5
 
 ***
 
-### **Task 3**: Complete the following Quests 2-4. 
+## **Task 3**: Complete the following Quests 2-4. 
 ### Task performance time: 4 min
 ### Task errors: The game did not indicate required button to press in order to pick up an item during quest number 3.
 ### User rating 0- 5: 3
 
 ***
 
-### **Task 4**: Visit the shop and interact with an NPC. 
+## **Task 4**: Visit the shop and interact with an NPC. 
 ### Task performance time:4 min.
 ### Task errors: no errors.
 ### User rating 0- 5: 5
 
 ***
 
-### **Task 5**: Find signs with information about the COVID. 
+## **Task 5**: Find signs with information about the COVID. 
 ### Task performance time: 20 sec
 ### Task errors: No errors.
 ### User rating 0- 5: 3
 
 ***
 
-### **Task 6**: Check out the In-Game menu and use some items.  
+## **Task 6**: Check out the In-Game menu and use some items.  
 ### Task performance time: 50 sec
 ### Task errors: No errors
 ### User rating 0- 5: 5
@@ -48,42 +48,42 @@
 # 2nd participant
 
 ***
-### **Task 1**: Explore the main menu, check if all of the options are functioning correctly and start a new game. 
+## **Task 1**: Explore the main menu, check if all of the options are functioning correctly and start a new game. 
 ### Task performance time: 22 sec.
 ### Task errors: Options menu doesn't work.
 ### User rating 0- 5: 2
 
 ***
 
-### **Task 2**: Interact with the tutorial NPC, check the signs and check your available Quests. 
+## **Task 2**: Interact with the tutorial NPC, check the signs and check your available Quests. 
 ### Task performance time:1 min 40 sec.
 ### Task errors: No errors.
 ### User rating 0- 5: 5
 
 ***
 
-### **Task 3**: Complete the following Quests 2-4. 
+## **Task 3**: Complete the following Quests 2-4. 
 ### Task performance time: 3 min 50 sec.
 ### Task errors: No errors.
 ### User rating 0- 5: 3
 
 ***
 
-### **Task 4**: Visit the shop and interact with an NPC. 
+## **Task 4**: Visit the shop and interact with an NPC. 
 ### Task performance time: 1 min 5 sec.
 ### Task errors: Door enter and exit colliders are placed too close, therefore caused the player to exit the scene unintentionally
 ### User rating 0- 5: 5
 
 ***
 
-### **Task 5**: Find signs with information about the COVID. 
+## **Task 5**: Find signs with information about the COVID. 
 ### Task performance time: 15 sec
 ### Task errors: No errors.
 ### User rating 0- 5: 4
 
 ***
 
-### **Task 6**: Check out the In-Game menu and use some items.  
+## **Task 6**: Check out the In-Game menu and use some items.  
 ### Task performance time: 1min 42 sec
 ### Task errors: No errors.
 ### User rating 0- 5: 4

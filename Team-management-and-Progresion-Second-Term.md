@@ -2,7 +2,7 @@
 https://trello.com/b/nKSqhjMO/game-design
 
 ***
-Spring 1 
+Sprint 1 
 
 ***
 

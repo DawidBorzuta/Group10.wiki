@@ -436,7 +436,7 @@
 | The game should be educational about Covid,                          |
 | The game should target younger audience,                             |
 |                                                                      |
-| **Quality:** High quality textures, bug free.                        |
+| **Quality:** High quality textures, Bug free.                        |
 |                                                                      |
 | **Tasks set:**                                                       |
 |                                                                      |

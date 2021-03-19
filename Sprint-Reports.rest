@@ -141,12 +141,12 @@
 |                                                                      |
 | **Requirements:**                                                    |
 |                                                                      |
-| **User Function:** Working quests/missions, progression system, save |
-| and load the game, changeable equipment, interactive shop.           |
+| **User Function:** Working quests/missions, Progression system, Save |
+| and load the game, Changeable equipment, Interactive shop.           |
 |                                                                      |
 | **Process:** Clear code.                                             |
 |                                                                      |
-| **User Interface:** Working buttons, easy to navigate, readable      |
+| **User Interface:** Working buttons, Easy to navigate, Readable      |
 | interface                                                            |
 |                                                                      |
 | **Design:** One style/theme, Variety of interactable NPC’s,          |
@@ -296,7 +296,7 @@
 |                                                                      |
 | **Performance:** Optimised game.                                     |
 |                                                                      |
-| **Design:** One style/theme, Variety of interactable NPC’s,          |
+| **Design:** One style theme, Variety of interactable NPC’s,          |
 |  Animated NPC’s.                                                     |
 |                                                                      |
 | **Quality:** High quality textures.                                  |

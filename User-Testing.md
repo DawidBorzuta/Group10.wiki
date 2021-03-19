@@ -89,7 +89,7 @@
 ### User rating 1-5: 4
 
 ***
-## On average, it took both peers:
+# On average, it took both peers:
 ### 21 seconds to complete task #1
 ### 1 minute 30 seconds to complete task #2
 ### 3 minutes 55 seconds to complete task #3

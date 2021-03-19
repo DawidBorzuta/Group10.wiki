@@ -150,7 +150,7 @@
 | interface                                                            |
 |                                                                      |
 | **Design:** One style/theme, Variety of interactable NPC’s,          |
-|  Animated NPC’s.                                                     |
+| Animated NPC's.                                                      |
 |                                                                      |
 | **Quality:** High quality textures.                                  |
 |                                                                      |
@@ -297,7 +297,7 @@
 | **Performance:** Optimised game.                                     |
 |                                                                      |
 | **Design:** One style/theme, Variety of interactable NPC’s,          |
-|  Animated NPC’s.                                                     |
+| Animated NPC's.                                                      |
 |                                                                      |
 | **Quality:** High quality textures.                                  |
 |                                                                      |
@@ -431,9 +431,10 @@
 |                                                                      |
 | **Performance:** Optimised game.                                     |
 |                                                                      |
-| **Design:** One style/theme, Balanced levels, The game should be     |
-| educational about covid, The game should target younger audience,    |
-| Variety of interactable NPC’s, Animated NPC’s.                       |
+| **Design:** One style/theme, Variety of interactable NPC’s,          |
+| Animated NPC's, Balanced levels,                                     |
+| The game should be educational about Covid,                          |
+| The game should target younger audience,                             |
 |                                                                      |
 | **Quality:** High quality textures, bug free.                        |
 |                                                                      |

@@ -26,7 +26,7 @@
 ***
 
 ## **Task 4**: Visit the shop and interact with an NPC. 
-### Task performance time:4 min.
+### Task performance time: 4 min.
 ### Task errors: no errors.
 ### User rating 1-5: 5
 
@@ -89,3 +89,13 @@
 ### User rating 1-5: 4
 
 ***
+## On average, it took both peers:
+### 21 seconds to complete task #1
+### 1 minute 30 seconds to complete task #2
+### 3 minutes 55 seconds to complete task #3
+### 2 minutes 33 seconds to complete task #4
+### 17 seconds to complete task #5
+### 1 minute 16 seconds to complete task #6
+
+
+

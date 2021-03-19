@@ -10,13 +10,14 @@
 | **Requirements:**                                                    |
 |                                                                      |
 | **User Function:** Changeable equipment, Save/Load the game,         |
-| Progression system.                                                  |
+| Progression system, Variety of different items.                      |
 |                                                                      |
 | **Process:** Clear code.                                             |
 |                                                                      |
 | **User Interface:** Working buttons, Sound effects.                  |
 |                                                                      |
-| **Design:** One style/theme.                                         |
+| **Design:** One style/theme Variety of interactable NPC’s,           |
+|  Animated NPC’s.                                                     |
 |                                                                      |
 | **Quality:** High quality textures.                                  |
 |                                                                      |

@@ -4,7 +4,7 @@
 # 1st participant
 
 ***
-### **Task 1**: Explore the main menu, check if all of the options are functioning correctly and start a new game. 
+## **Task 1**: Explore the main menu, check if all of the options are functioning correctly and start a new game. 
 ### Task performance time: 20 sec.
 ### Task errors: Options menu doesn't work.
 ### User rating 0- 5: 3

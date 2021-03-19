@@ -1,4 +1,4 @@
-
+The purpose of the testing is to investigate and assess the project from “Group 10” and the product “Hero-19” in various ways, as this is an essential stage of the product development pipeline. According to the article (Why game Testing? Importance of Game testing in Video Game Development, 2021), ‘Functional testing is targeted for identifying and eliminating all kinds of bugs, errors or defects. These are looked at, in the major components of the game like Graphics, Audio-Visual synchronisation, Combat controls, Game floor transitions, Movement controls, Menu transitions, Performance issue etc. Each component should function at its hundred percent for the game to function perfectly as a whole. Functional testing ensures that a game functions as per its advertised promise.’ In the case of the Group 10, the functional testing will be accomplished by two peers. The peers will be asked to undertake a set of in game tasks, their time and any errors that they will encounter will be also recorded during that testing. This will be followed by few questions about the overall satisfaction of the gameplay and presented below:
 
 
 # 1st participant
